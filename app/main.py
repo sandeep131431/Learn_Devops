@@ -13,6 +13,6 @@ def home():
 @app.get("/hello/{name}")
 def hello(name: str):
     return {
-        "message": f"Hello {name}!",
+        "message": f"Hello sandeep bhai kaise hai or tera naam ye hai  {name}!",
         "status": "success"
     }
